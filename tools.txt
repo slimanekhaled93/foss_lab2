@@ -1,3 +1,4 @@
 1. LibreOffice
 2. GIMP
 3. VLC Media Player
+4. Firefox
